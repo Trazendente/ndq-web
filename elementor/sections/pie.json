@@ -1,0 +1,176 @@
+{
+  "version": "0.4",
+  "title": "NDQ · pie",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "d2001654",
+      "elType": "container",
+      "settings": {
+        "_css_classes": "site-footer",
+        "content_width": "full",
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "25a5e301",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "8da4dabf",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "assets/images/ndq-wordmark.svg",
+                  "id": ""
+                },
+                "image_size": "full",
+                "caption_source": "none",
+                "alt": "Neurodesarrollo Quito",
+                "link_to": "custom",
+                "link": {
+                  "url": "/inicio/"
+                },
+                "_css_classes": "logo"
+              },
+              "elements": [],
+              "widgetType": "image"
+            },
+            {
+              "id": "c415505d",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Atención y orientación a familias.</p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ]
+        },
+        {
+          "id": "41f448af",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "640bacfb",
+              "elType": "widget",
+              "settings": {
+                "title": "NDQ",
+                "header_size": "h3"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "35139ef8",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p><a href=\"/inicio/\">Inicio</a><br><a href=\"/servicios/\">Servicios</a><br><a href=\"/nosotros/\">Nosotros</a><br><a href=\"/contacto-sedes/\">Contacto y sedes</a><br><a href=\"/nosotros/#equipo\">Equipo</a></p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ]
+        },
+        {
+          "id": "3341b16b",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "1b04f217",
+              "elType": "widget",
+              "settings": {
+                "title": "Servicios",
+                "header_size": "h3"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "cfd17996",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p><a href=\"/servicios/#evaluaciones\">Evaluaciones</a><br><a href=\"/servicios/#intervenciones\">Intervenciones</a><br><a href=\"/contacto-sedes/\">Contacto y sedes</a></p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ]
+        },
+        {
+          "id": "1a1162ec",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "89a1c105",
+              "elType": "widget",
+              "settings": {
+                "title": "Hablemos por WhatsApp",
+                "header_size": "h3"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "0026476a",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p><a href=\"https://wa.me/593987474317\">098 747 4317 ↗</a></p>",
+                "_css_classes": "footer-phone"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "efbc0848",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p><a href=\"mailto:info@neurodesarrolloquito.com\">info@neurodesarrolloquito.com</a></p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "8ada660e",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Lumbisí · El Batán</p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ]
+        },
+        {
+          "id": "90af7edb",
+          "elType": "widget",
+          "settings": {
+            "editor": "<p>© Neurodesarrollo Quito</p>",
+            "_css_classes": "copyright"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+        }
+      ]
+    }
+  ]
+}

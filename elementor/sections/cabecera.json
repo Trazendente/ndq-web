@@ -1,0 +1,121 @@
+{
+  "version": "0.4",
+  "title": "NDQ · cabecera",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "3e6bf6c8",
+      "elType": "container",
+      "settings": {
+        "_css_classes": "site-header wrap",
+        "content_width": "full",
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "43814346",
+          "elType": "widget",
+          "settings": {
+            "image": {
+              "url": "assets/images/ndq-wordmark.svg",
+              "id": ""
+            },
+            "image_size": "full",
+            "caption_source": "none",
+            "alt": "Neurodesarrollo Quito",
+            "link_to": "custom",
+            "link": {
+              "url": "/inicio/"
+            },
+            "_css_classes": "logo"
+          },
+          "elements": [],
+          "widgetType": "image"
+        },
+        {
+          "id": "01ec4021",
+          "elType": "container",
+          "settings": {
+            "_css_classes": "nav-links",
+            "content_width": "full",
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "fffb8e85",
+              "elType": "widget",
+              "settings": {
+                "text": "Inicio",
+                "link": {
+                  "url": "/inicio/",
+                  "is_external": ""
+                },
+                "_css_classes": "nav-link"
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "4728a264",
+              "elType": "widget",
+              "settings": {
+                "text": "Servicios",
+                "link": {
+                  "url": "/servicios/",
+                  "is_external": ""
+                },
+                "_css_classes": "nav-link"
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "9c882d5c",
+              "elType": "widget",
+              "settings": {
+                "text": "Nosotros",
+                "link": {
+                  "url": "/nosotros/",
+                  "is_external": ""
+                },
+                "_css_classes": "nav-link"
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "0588f590",
+              "elType": "widget",
+              "settings": {
+                "text": "Contacto y sedes",
+                "link": {
+                  "url": "/contacto-sedes/",
+                  "is_external": ""
+                },
+                "_css_classes": "nav-link"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ]
+        },
+        {
+          "id": "6c41101f",
+          "elType": "widget",
+          "settings": {
+            "text": "Consultar por WhatsApp　 ↗",
+            "link": {
+              "url": "https://wa.me/593987474317",
+              "is_external": "true"
+            }
+          },
+          "elements": [],
+          "widgetType": "button"
+        }
+      ]
+    }
+  ]
+}
